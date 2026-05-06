@@ -1,0 +1,24 @@
+# Build
+Builds/
+build/
+*.o
+*.obj
+*.d
+
+# IDE
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# JUCE generated
+JuceLibraryCode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VST output
+*.vst3
+*.dll
